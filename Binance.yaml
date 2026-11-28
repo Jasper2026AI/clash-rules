@@ -1,0 +1,82 @@
+# NAME: Binance (Clash rule-provider, behavior: classical)
+# 配合 Binance_Reject.yaml 使用，确保 App 登录全程走代理通道
+payload:
+  # 主域名
+  - DOMAIN-SUFFIX,binance.com
+  - DOMAIN-SUFFIX,binance.info
+  - DOMAIN-SUFFIX,binance.me
+  - DOMAIN-SUFFIX,binance.im
+  - DOMAIN-SUFFIX,binance.cc
+  - DOMAIN-SUFFIX,binance.co
+  - DOMAIN-SUFFIX,binance.net
+  - DOMAIN-SUFFIX,binance.org
+  - DOMAIN-SUFFIX,binance.us
+  - DOMAIN-SUFFIX,binance.cloud
+  - DOMAIN-SUFFIX,binance.vision
+  - DOMAIN-SUFFIX,binance.charity
+  - DOMAIN-SUFFIX,binance.click
+  - DOMAIN-SUFFIX,binanceapi.com
+  - DOMAIN-SUFFIX,binancefuture.com
+  - DOMAIN-SUFFIX,binancecnt.com
+  - DOMAIN-SUFFIX,bnbchain.org
+  - DOMAIN-SUFFIX,bscscan.com
+
+  # 备用 / 影子调度域名
+  - DOMAIN-KEYWORD,suitechsui
+  - DOMAIN-KEYWORD,marketwebb
+  - DOMAIN-SUFFIX,mokexapp.com
+  - DOMAIN-SUFFIX,devfdg.net
+  - DOMAIN-SUFFIX,bntx.info
+  - DOMAIN-SUFFIX,binancezh.be
+  - DOMAIN-SUFFIX,binancezh.biz
+  - DOMAIN-SUFFIX,binancezh.cc
+  - DOMAIN-SUFFIX,binancezh.co
+  - DOMAIN-SUFFIX,binancezh.com
+  - DOMAIN-SUFFIX,binancezh.info
+  - DOMAIN-SUFFIX,binancezh.ink
+  - DOMAIN-SUFFIX,binancezh.kim
+  - DOMAIN-SUFFIX,binancezh.link
+  - DOMAIN-SUFFIX,binancezh.live
+  - DOMAIN-SUFFIX,binancezh.mobi
+  - DOMAIN-SUFFIX,binancezh.net
+  - DOMAIN-SUFFIX,binancezh.pro
+  - DOMAIN-SUFFIX,binancezh.sh
+  - DOMAIN-SUFFIX,binancezh.top
+  - DOMAIN-SUFFIX,bnappzh.co
+  - DOMAIN-SUFFIX,bnbzh.ac
+  - DOMAIN-SUFFIX,saasexch.cc
+  - DOMAIN-SUFFIX,saasexch.co
+  - DOMAIN-SUFFIX,saasexch.io
+  - DOMAIN-SUFFIX,saasexch.com
+  - DOMAIN-SUFFIX,yingwangtech.cloud
+  - DOMAIN-SUFFIX,yingwangtech.net
+  - DOMAIN-SUFFIX,yingwangtech.mobi
+  - DOMAIN-SUFFIX,yingwangtech.club
+  - DOMAIN-SUFFIX,yingwangtech.cc
+
+  # 静态资源 / 追踪日志
+  - DOMAIN-SUFFIX,bnbstatic.com
+  - DOMAIN-SUFFIX,bncstatic.com
+  - DOMAIN-SUFFIX,bscdnweb.com
+  - DOMAIN-SUFFIX,bntrace.com
+  - DOMAIN-SUFFIX,bnc-t.com
+  - DOMAIN-SUFFIX,nftstatic.com
+  - DOMAIN,public-1306379396.file.myqcloud.com
+  - DOMAIN,static-file-1306379396.file.myqcloud.com
+
+  # 登录风控 / 滑块验证码 / 证书 / 云端
+  - DOMAIN-SUFFIX,forter.com
+  - DOMAIN-SUFFIX,geetest.com
+  - DOMAIN-SUFFIX,geevisit.com
+  - DOMAIN,crt.r2m01.amazontrust.com
+  - DOMAIN,crt.rootca1.amazontrust.com
+  - DOMAIN,crt.rootg2.amazontrust.com
+  - DOMAIN,d3sknckuh1o9tg.cloudfront.net
+  - DOMAIN,bin-prod-new-websocket-alb-1463526464.ap-northeast-1.elb.amazonaws.com
+  - DOMAIN,aad90d5c0e88c4b4285bd912f64d970d-1403944741.ap-northeast-1.elb.amazonaws.com
+
+  # 海外 AWS 加速直连 IP
+  - IP-CIDR,52.68.117.1/32,no-resolve
+  - IP-CIDR,35.77.148.188/32,no-resolve
+  - IP-CIDR,54.150.106.1/32,no-resolve
+  - IP-CIDR,13.248.135.87/32,no-resolve
