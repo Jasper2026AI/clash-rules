@@ -1,9 +1,21 @@
 # NAME: Polymarket (Clash rule-provider, behavior: classical)
 # 覆盖 polymarket.com 全部子域名（clob / gamma-api / data-api / relayer-v2 / ws-subscriptions-clob 等）
 payload:
-  # 主域名
+  # Polymarket Core & API
   - DOMAIN-SUFFIX,polymarket.com
-  # 登录（Magic 邮箱登录）
+  - DOMAIN-SUFFIX,polymarket.io
+  - DOMAIN-SUFFIX,polymarket.us
+  - DOMAIN-SUFFIX,poly.market
+
+  # Auth & Embedded Wallet (Magic Link / Privy / Turnkey)
   - DOMAIN-SUFFIX,magic.link
+  - DOMAIN-SUFFIX,trymagic.com
+  - DOMAIN-SUFFIX,privy.io
+  - DOMAIN-SUFFIX,turnkey.com
+
+  # Deposit & Cross-chain Bridge
+  - DOMAIN-SUFFIX,relay.link
+  - DOMAIN-SUFFIX,fun.xyz
+
   # Polygon 链上 RPC
   - DOMAIN,polygon-mainnet.g.alchemy.com
