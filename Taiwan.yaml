@@ -1,0 +1,78 @@
+# NAME: Taiwan Local Services (Clash rule-provider, behavior: classical)
+# 建议置于 Apple / Google / Microsoft / 社交与流媒体规则之后、Global / Final 之前
+# 后续如有遗漏的非 .tw 台湾网站，直接在此补充并推送即可三端同步更新
+payload:
+  # 台湾顶级域名总兜底（覆盖 90%+ 台湾银行、电商、政府、高校、论坛与媒体 .tw / .com.tw / .gov.tw 等）
+  - DOMAIN-SUFFIX,tw
+
+  # 台湾银行、金控、证券与支付（非 .tw 域名）
+  - DOMAIN-SUFFIX,ctbcbank.com
+  - DOMAIN-SUFFIX,ctbcholding.com
+  - DOMAIN-SUFFIX,fubon.com
+  - DOMAIN-SUFFIX,cathayholdings.com
+  - DOMAIN-SUFFIX,sinopac.com
+  - DOMAIN-SUFFIX,yuanta.com
+  - DOMAIN-SUFFIX,kgi.com
+  - DOMAIN-SUFFIX,kgibank.com
+  - DOMAIN-SUFFIX,o-bank.com
+  - DOMAIN-SUFFIX,jkopay.com
+  - DOMAIN-SUFFIX,jkos.com
+  - DOMAIN-SUFFIX,newebpay.com
+  - DOMAIN-SUFFIX,tappaysdk.com
+  - DOMAIN-SUFFIX,maicoin.com
+  - DOMAIN-SUFFIX,bitopro.com
+  - DOMAIN-SUFFIX,bitoex.com
+
+  # 台湾电商、票务、旅游与航司（非 .tw 域名）
+  - DOMAIN-SUFFIX,shopeemobile.com
+  - DOMAIN-SUFFIX,susercontent.com
+  - DOMAIN-SUFFIX,shopee.io
+  - DOMAIN-SUFFIX,pinkoi.com
+  - DOMAIN-SUFFIX,kktix.com
+  - DOMAIN-SUFFIX,kktix.cc
+  - DOMAIN-SUFFIX,tixcraft.com
+  - DOMAIN-SUFFIX,openpoint.com
+  - DOMAIN-SUFFIX,inline.app
+  - DOMAIN-SUFFIX,eztable.com
+  - DOMAIN-SUFFIX,kkday.com
+  - DOMAIN-SUFFIX,liontravel.com
+  - DOMAIN-SUFFIX,evaair.com
+  - DOMAIN-SUFFIX,china-airlines.com
+  - DOMAIN-SUFFIX,starlux-airlines.com
+  - DOMAIN-SUFFIX,tigerairtw.com
+
+  # 台湾影音流媒体与电信运营商（非 .tw 域名）
+  - DOMAIN,bahamut.akamaized.net
+  - DOMAIN,d3c7rimkq79yfu.cloudfront.net
+  - DOMAIN-SUFFIX,kktv.me
+  - DOMAIN-SUFFIX,kktvapp.com
+  - DOMAIN-SUFFIX,kkbox.com
+  - DOMAIN-SUFFIX,kfs.io
+  - DOMAIN-SUFFIX,litv.tv
+  - DOMAIN-SUFFIX,4gtv.tv
+  - DOMAIN-SUFFIX,ofiii.com
+  - DOMAIN-SUFFIX,catchplay.com
+  - DOMAIN-SUFFIX,gagaoolala.com
+  - DOMAIN-SUFFIX,hinet.net
+  - DOMAIN-SUFFIX,taiwanmobile.com
+  - DOMAIN-SUFFIX,fetnet.net
+
+  # 台湾论坛、社区与主流媒体（非 .tw 域名）
+  - DOMAIN-SUFFIX,ptt.cc
+  - DOMAIN-SUFFIX,pttweb.cc
+  - DOMAIN-SUFFIX,disp.cc
+  - DOMAIN-SUFFIX,mobile01.com
+  - DOMAIN-SUFFIX,dcard.io
+  - DOMAIN-SUFFIX,dcard.cc
+  - DOMAIN-SUFFIX,plurk.com
+  - DOMAIN-SUFFIX,pixnet.net
+  - DOMAIN-SUFFIX,udn.com
+  - DOMAIN-SUFFIX,ettoday.net
+  - DOMAIN-SUFFIX,setn.com
+  - DOMAIN-SUFFIX,chinatimes.com
+  - DOMAIN-SUFFIX,nownews.com
+  - DOMAIN-SUFFIX,storm.mg
+  - DOMAIN-SUFFIX,thenewslens.com
+  - DOMAIN-SUFFIX,twreporter.org
+  - DOMAIN-SUFFIX,cool3c.com
+  - DOMAIN-SUFFIX,vocus.cc
