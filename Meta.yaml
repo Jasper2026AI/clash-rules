@@ -1,0 +1,44 @@
+# NAME: Meta Ecosystem (Clash rule-provider, behavior: classical)
+# 合并 Meta Muse AI、Meta AI、Threads、Messenger、Quest/Oculus 及 Facebook / Instagram / WhatsApp 核心域
+# 建议与上游 Instagram / Whatsapp / Facebook / Facebook_IP 规则集共同指向同一 Meta 策略组，避免跨 App IP 关联与送中风控
+payload:
+  # Muse AI 主站与后端接口（已合并原 Muse.yaml）
+  - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,museai.com
+
+  # Meta AI 核心底座、认证、沙盒与隐私推理网关
+  - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,ai.meta.com
+  - DOMAIN,imagine.meta.com
+  - DOMAIN,llama.meta.com
+  - DOMAIN,auth.meta.com
+  - DOMAIN-SUFFIX,metaaivm.com
+  - DOMAIN-SUFFIX,metaaiusercontent.com
+  - DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+  - DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+
+  # Meta 核心生态、Threads、Messenger 与 Quest / Oculus
+  - DOMAIN-SUFFIX,meta.com
+  - DOMAIN-SUFFIX,threads.net
+  - DOMAIN-SUFFIX,threads.com
+  - DOMAIN-SUFFIX,messenger.com
+  - DOMAIN-SUFFIX,m.me
+  - DOMAIN-SUFFIX,oculus.com
+  - DOMAIN-SUFFIX,oculuscdn.com
+  - DOMAIN-SUFFIX,oculusvr.com
+  - DOMAIN-SUFFIX,metaquest.com
+
+  # Facebook / Instagram / WhatsApp 核心域名兜底
+  - DOMAIN-SUFFIX,facebook.com
+  - DOMAIN-SUFFIX,facebook.net
+  - DOMAIN-SUFFIX,fb.com
+  - DOMAIN-SUFFIX,fb.me
+  - DOMAIN-SUFFIX,fbcdn.net
+  - DOMAIN-SUFFIX,fbsbx.com
+  - DOMAIN-SUFFIX,fbwat.ch
+  - DOMAIN-SUFFIX,instagram.com
+  - DOMAIN-SUFFIX,cdninstagram.com
+  - DOMAIN-SUFFIX,ig.me
+  - DOMAIN-SUFFIX,whatsapp.com
+  - DOMAIN-SUFFIX,whatsapp.net
+  - DOMAIN-SUFFIX,wa.me
